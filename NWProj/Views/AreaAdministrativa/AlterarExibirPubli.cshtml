@@ -1,0 +1,103 @@
+﻿@model RoupaViewModel
+
+
+@{
+    ViewData["Title"] = "ViewAlterarExibir";
+}
+
+@{
+    ViewData["Title"] = "Alterar Colaborador";
+    Layout = "~/Views/Shared/_LayoutAdminstrativo.cshtml";
+
+
+}
+
+<div class="text-center">
+    <h1 class="display-4">Alterar Colaborador</h1>
+</div>
+
+
+<form asp-controller="AreaAdministrativa" asp-action="AlterarProcessarPubli" method="post">
+
+    <div>
+        <input type="hidden" asp-for="Id_roupa" />
+    </div>
+
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+
+            <label for="nome" class="form-label">Titulo</label>
+            <input type="text" class="form-control" id="nome"
+                   placeholder="Digite o Email." asp-for="Titulo">
+        </div>
+
+        <div class="col-md-6">
+
+            <label for="DataNasc" class="form-label">Descrição</label>
+            <input type="date" class="form-control" id="DataNasc"
+                   placeholder="Digite a data de nascimento." asp-for="Descricao">
+
+        </div>
+    </div>
+    <br />
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+            <label for="QtdeFilhos" class="form-label">Valor</label>
+            <input type="text" asp-format="{0:N2}" class="form-control" id="senha"
+                   placeholder="Digite o valor" asp-for="Valor">
+
+        </div>
+
+        <div class="col-md-6">
+
+            <label for="idComissao" class="form-label">Tamanho</label>
+            <input type="text" class="form-control" id="idComissao"
+                   placeholder="Digite o tamanho" asp-for="Tamanho">
+
+
+        </div>
+    </div>
+
+    <br />
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+            <div class="col-md-6">
+                <label for="idComissao" class="form-label">Cor</label>
+                <input type="text" class="form-control" id="idComissao"
+                       placeholder="Cor" asp-for="Cor">
+
+
+            </div>
+        </div>
+        <div class="col-md-6">
+            <label for="idComissao" class="form-label">Gênero</label>
+            <input type="text" class="form-control" id="idComissao"
+                   placeholder="Cor" asp-for="Cor">
+
+
+        </div>
+    </div>
+    <div class="row gx-5">
+        <div class="col-md-6">
+            <div class="col-md-6">
+                <label class="fonte">Imagem</label>
+                <input type="file" class="form-control" id="img" asp-for="File">
+            </div>
+        </div>
+    </div>
+    <br />
+
+    <div class="d-grid gap-2">
+        <button type="submit" class="btn btn-primary">Alterar</button>
+
+        <a class="btn btn-secondary" role="button" asp-controller="AreaAdministrativa" asp-action="SelecionarUsu">Voltar</a>
+    </div>
+</form>
+
+
+
+
+

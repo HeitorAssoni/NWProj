@@ -1,0 +1,15 @@
+﻿@if (User.Identity.IsAuthenticated)
+{
+    <form method="post" class="form-inline" asp-controller="Credencial" asp-action="Logout">
+
+        Bem vindo <strong> @User.FindFirst("Nome").Value </strong>  &emsp;
+
+        <button type="submit" class="ml-2 btn btn-primary mx-5">Logout</button>
+    </form>
+}
+else
+{
+    <a class="link-success" style="text-decoration: none;"
+       asp-controller="Usuario" asp-action="InserirExibir"><i class="fal fa-user"></i></a>
+
+}

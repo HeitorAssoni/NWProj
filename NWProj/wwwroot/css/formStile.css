@@ -1,0 +1,79 @@
+
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* Estilos padrões para telas maiores */
+.Centralizar-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    margin-top: 20px;
+}
+.container1 {
+    background-color: white;
+    margin-top: 20px;
+    width: 500px;
+    height: auto; /* Ajustado para evitar altura fixa */
+    display: flex;
+    justify-items: center;
+    border-radius: 20px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.4);
+}
+
+.estiloform {
+    width: 450px;
+    height: 50px;
+    border-radius: 40px;
+}
+
+.imgLogo {
+    width: 200px;
+    height: 200px;
+}
+
+.titulo {
+    font-weight: 600;
+    font-size: 50px;
+    font-family: "Poppins", sans-serif;
+}
+
+.fonte {
+    margin-top: 15px;
+    margin-left: 20px;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Media query para telas menores (celulares) */
+@media (max-width: 600px) {
+    .container1 {
+        width: 90%; /* Deixa a largura da container ocupar 90% da tela */
+        margin-top: 10px;
+        border-radius: 15px;
+        box-shadow: 0px 3px 7px rgba(0, 0, 0, 0.3);
+    }
+
+    .estiloform {
+        width: 100%; /* Deixa o formulário ocupar toda a largura da tela */
+        height: 45px;
+        border-radius: 30px;
+    }
+
+    .imgLogo {
+        width: 150px; /* Reduz o tamanho da logo */
+        height: 150px;
+    }
+
+    .titulo {
+        font-size: 35px; /* Reduz o tamanho da fonte do título */
+    }
+
+    .fonte {
+        font-size: 13px; /* Reduz o tamanho da fonte do texto */
+        margin-left: 10px; /* Ajusta a margem */
+    }
+}

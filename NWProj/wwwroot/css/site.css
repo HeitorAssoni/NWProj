@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/Brown and White Minimalist Fashion Presentation.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    min-height: 100vh; /* Garante que cobre toda a tela */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.text, .descr, .bio, .nome, .tituloPC {
+    color: #ffffff; /* Branco para maior contraste */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8); /* Sombra no texto */
+}
+
+/* Links */
+a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+    a:hover {
+        color: #ffcc00; /* Tom amarelo no hover */
+    }
+
+.basedoCard {
+    border: 20px, black;
+}
+
+.text {
+    margin-top: 18px;
+    font-size: small;
+    margin-left: -55px;
+}
+
+.textdescr {
+    margin-left: -125px;
+}
+
+.profileinfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.textTitulo {
+    margin-left: -55px;
+}
+
+.posicao {
+    display: flex;
+    justify-content: left;
+}
+
+.public {
+    margin-top: 30px;
+    margin-left: 45px;
+}
+
+
+.caixa {
+    margin-top: -12px;
+    display: flex;
+    justify-content: space-between;
+    height: 200px;
+    background-color: #333; 
+    backdrop-filter: blur(10px);
+}
+
+.texto {
+    margin-top: 35px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: 16px; /* Ajuste conforme o necessário */
+}
+
+.textopequeno {
+    margin-top: 35px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: x-small; /* Ajuste conforme o necessário */
+}
+
+.espacamentoDIV {
+    margin-top: 15px;
+}
+
+.linha-customizada {
+    width: 50px;
+    height: 0.05px;
+    background: black;
+}
+
+.TextDescr {
+    font-size: xx-small;
+}
+
+.caixa1 {
+    display: flex;
+    height: 40px;
+    justify-content: space-between;
+    background-color: transparent; /* Fundo transparente */
+    margin-top: 0; /* Ajuste das margens */
+    box-shadow: none; /* Remove sombra */
+}
+
+
+.btn-line {
+    font-size: 12px;
+    font-weight: bold;
+    width: 100%;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.bio {
+    padding-left: 7px;
+    font-family: 'Roboto', sans-serif;
+    .nome
+
+{
+    font-size: 15px;
+    font-weight: bolder;
+    font-family: 'Roboto', sans-serif;
+}
+
+.descrPerfil {
+    font-size: 10px;
+    font-family: 'Roboto', sans-serif;
+}
+
+}
+
+a {
+    color: black;
+}
+/* Pc e tablet */
+.fundo {
+    background-color: transparent; /* Fundo transparente */
+    box-shadow: none; /* Remove sombra */
+    width: 100%;
+    height: 150px;
+}
+
+.posicao_img {
+    display: flex;
+    justify-content: center;
+}
+
+.tituloPC {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #333;
+}
+
+.espacamentopc {
+    margin-left: -100px;
+    margin-top: 200px;
+}
+
+.caixa2 {
+    background-color: hsl(210, 10%, 84%);
+    border-radius: 10px;
+    width: 100%;
+    height: 150px;
+}
+
+.img {
+    margin-left: -15px;
+    margin-top: -10px;
+}
+
+.nome {
+    margin-top: 35px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 20px; /* Ajuste conforme o necessário */
+}
+
+.bloco1 {
+    display: flex;
+    justify-content: flex-start;
+}
+

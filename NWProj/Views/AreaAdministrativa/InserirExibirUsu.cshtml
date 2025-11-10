@@ -1,0 +1,88 @@
+﻿@model UsuarioViewModel
+@{
+    ViewData["Title"] = "ViewAlterarExibir";
+}
+
+@{
+    ViewData["Title"] = "Alterar Colaborador";
+    Layout = "~/Views/Shared/_LayoutAdminstrativo.cshtml";
+
+
+}
+
+<div class="text-center">
+    <h1 class="display-4">Adicionar Colaborador</h1>
+</div>
+
+
+<form asp-controller="AreaAdministrativa" asp-action="InserirProcessarUsu" method="post">
+
+
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+
+            <label for="nome" class="form-label">Email</label>
+            <input type="text" class="form-control" id="nome"
+                   placeholder="Digite o Email." asp-for="Email">
+        </div>
+
+        <div class="col-md-6">
+
+            <label for="DataNasc" class="form-label">Data De Nascimento</label>
+            <input type="date" class="form-control" id="DataNasc"
+                   placeholder="Digite a data de nascimento." asp-for="DataNasc">
+
+        </div>
+    </div>
+    <br />
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+            <label for="QtdeFilhos" class="form-label">Senha</label>
+            <input type="number" class="form-control" id="senha"
+                   placeholder="Digite a senha" asp-for="Senha">
+
+        </div>
+
+        <div class="col-md-6">
+
+            <label for="idComissao" class="form-label">Telefone</label>
+            <input type="text" class="form-control" id="idComissao"
+                   placeholder="Digite o telefone" asp-for="Telefone">
+
+
+        </div>
+    </div>
+
+    <br />
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+
+            <label for="idComissao" class="form-label">Nome Completo</label>
+            <input type="text" class="form-control" id="idComissao"
+                   placeholder="Nome completo.." asp-for="Nome_Completo">
+
+
+        </div>
+
+        <div class="col-md-6">
+            <label for="idComissao" class="form-label">Permissão</label>
+            <input type="text" class="form-control" id="idComissao"
+                   placeholder="Permissão" asp-for="Permissao">
+
+
+        </div>
+    </div>
+    <br />
+
+    <div class="d-grid gap-2">
+        <button type="submit" class="btn btn-primary">Adicionar</button>
+
+        <a class="btn btn-secondary" role="button" asp-controller="AreaAdministrativa" asp-action="SelecionarUsu">Voltar</a>
+    </div>
+</form>
+
+
+

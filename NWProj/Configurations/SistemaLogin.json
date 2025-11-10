@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "StringConexaoSQLServer": "Data Source = HeitorNot\\SQLDOHEITOR; Database = BDNEWOLD; User ID= Heitor_Assoni; Password= 0507;"
+  }
+}

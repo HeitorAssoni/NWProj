@@ -1,0 +1,109 @@
+﻿@model UsuarioViewModel
+@{
+    ViewData["Title"] = "ViewPaginaPerfil";
+    Layout = "~/Views/Shared/_LayoutLogin.cshtml";
+}
+        <!----------------------------- Form box ----------------------------------->
+        <div class="form-box">
+
+            <!------------------- login form -------------------------->
+            <form asp-controller="Credencial" asp-action="LoginProcessar" method="post">
+            <div class="login-container" id="login">
+                <div class="top">
+                    <br />
+                    <br />
+                    <header>Faça Login</header>
+                    <span>Não tem uma conta? <a href="#" onclick="register()">Registre-se</a></span>
+                </div>
+                <div class="input-box">
+                    <input type="text" class="input-field" id="Email" placeholder="Email" asp-for="Email">
+                    <i class="bx bx-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" class="input-field" placeholder="Senha" asp-for="Senha">
+                    <i class="bx bx-lock-alt"></i>
+                </div>
+                <div class="input-box">
+                    <input type="submit" class="submit" value="Entrar">
+                </div>
+            </div>
+            </form>
+            <!------------------- registration form -------------------------->
+            <form asp-controller="Usuario" asp-action="InserirProcessar" method="post" class="form">
+            <div class="register-container" id="register">
+                <div class="top">
+                    <br />
+                    <br />
+                    <header>Cadastre-se</header>
+                     <span>Já tem uma conta? <a href="#" onclick="login()">Login</a></span>
+                </div>
+                <div class="two-forms">
+                    <div class="input-box">
+                        <input type="text" class="input-field" id="nome_completo" placeholder="Nome completo" asp-for="Nome_Completo">
+                        <i class="bx bx-user"></i>
+
+                    </div>
+                        <div class="input-box">
+                            <input type="text" class="input-field" id="email" placeholder="Email" asp-for="Email">
+                            <i class="bx bx-envelope"></i>
+                        </div>
+                </div>
+                <div class="two-forms">
+                <div class="input-box">
+                    <input type="password" class="input-field" id="senha"  placeholder="Senha" asp-for="Senha">
+                    <i class="bx bx-lock-alt"></i>
+                </div>
+                        <div class="input-box">
+                            <input type="date" class="input-field" id="dataNasc" asp-for="DataNasc">
+                            <i class="bx bx-calendar"></i>
+                        </div>
+                </div>
+                <div class="two-forms">
+                <div class="input-box">
+                    <input type="text" class="input-field" id="telefone" placeholder=" Telefone" asp-for="Telefone">
+                    <i class="bx bx-phone"></i>
+                </div>
+                </div>
+
+                <div class="input-box">
+                    <input type="submit" class="submit" value="Register">
+                </div>
+            </div>
+            </form>
+        </div>   
+    <script>
+
+        function myMenuFunction() {
+            var i = document.getElementById("navMenu");
+            if (i.className === "nav-menu") {
+                i.className += " responsive";
+            } else {
+                i.className = "nav-menu";
+            }
+        }
+
+    </script>
+    <script>
+        var a = document.getElementById("loginBtn");
+        var b = document.getElementById("registerBtn");
+        var x = document.getElementById("login");
+        var y = document.getElementById("register");
+        function login() {
+            x.style.left = "4px";
+            y.style.right = "-520px";
+            a.className += " white-btn";
+            b.className = "btn";
+            x.style.opacity = 1;
+            y.style.opacity = 0;
+        }
+        function register() {
+            x.style.left = "-510px";
+            y.style.right = "5px";
+            a.className = "btn";
+            b.className += " white-btn";
+            x.style.opacity = 0;
+            y.style.opacity = 1;
+        }
+    </script>
+
+

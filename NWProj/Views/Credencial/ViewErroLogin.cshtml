@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Erro | Login</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" integrity="sha384-zCbKRCUGaJDkqS1kPbPd7TveP5iyJE0EjAuZQTgFLD2ylzuqKfdKlfG/eSrtxUkn" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="~/css/erro.css" />
+</head>
+<body>
+
+    <!-- Conteúdo visível apenas para dispositivos móveis -->
+    <div class="d-block d-md-none" style="background-color: white; height: 100vh; display: flex; flex-direction: column; justify-content: center;">
+        <div class="container text-center">
+            <h1>Erro ao realizar login, tente novamente</h1>
+            <div class="container text-center">
+                <a class="" role="button" asp-controller="Usuario" asp-action="InserirExibir">
+                    <button type="button" class="btn return-button" style="color:yellow">VOLTAR</button>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Conteúdo visível apenas para desktop -->
+    <div class="d-none d-md-block">
+        <div class="container text-center">
+            <a class="" role="button" asp-controller="Usuario" asp-action="InserirExibir">
+                <button type="button" class="btn return-button" >VOLTAR</button>
+            </a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-fQybjgWLrvvRgtW6bFlB7jaZrFsaBXjsOMm/tB9LTS58ONXgqbR9W8oWht/amnpF" crossorigin="anonymous"></script>
+</body>
+</html>

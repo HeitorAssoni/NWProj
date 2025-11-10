@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@600&family=Teko:wght@500&display=swap');
+/* Estilos Globais */
+* {
+  font-family: 'Exo 2', sans-serif; /* Define a fonte global */
+  margin: 0; /* Remove a margem padrão */
+  padding: 0; /* Remove o padding padrão */
+  box-sizing: border-box; /* Inclui padding e borda no cálculo da largura e altura */
+  letter-spacing: 1px; /* Adiciona espaçamento entre letras */
+}
+
+/* Fonte para Títulos */
+.fonteTitulo {
+  font-family: 'Exo 2', sans-serif; /* Fonte específica para títulos */
+}
+
+/* Container Responsivo do Mapa */
+.map-responsive {
+  overflow: hidden; /* Esconde overflow */
+  position: relative; /* Contexto de posicionamento */
+  height: 400px; /* Altura fixa */
+  margin-bottom: 80px; /* Espaço abaixo */
+}
+
+/* Cabeçalho da Seção 4 do Card */
+.secao4-div-card h3 {
+  margin-bottom: 0px; /* Sem margem abaixo do cabeçalho */
+}
+
+/* Efeito de Hover */
+.efeito {
+  transition: 0.5s ease; /* Transição suave */
+}
+
+.efeito:hover {
+  transform: translateY(-8px); /* Move para cima ao passar o mouse */
+}
+
+/* Tamanho do Ícone */
+.tamanhoIcon {
+  width: 80px; 
+  height: 80px; /* Tamanho fixo para ícones */
+}
+
+/* Cores do Texto */
+.corLetra {
+  color: #ffffff; /* Cor do texto em branco */
+}
+
+.corLetra2 {
+  color: #2c2824; /* Cor do texto escuro */
+}
+
+/* Fonte para Parágrafos */
+.fonteP {
+  font-family: 'Barlow Condensed', sans-serif; /* Fonte específica para parágrafos */
+}
+
+/* Bordas e Sombra do Card */
+.borda {
+  border-radius: 15px; /* Cantos arredondados */
+  box-shadow: 0px 0px 10px 0px rgb(146, 143, 143); /* Efeito de sombra */
+}
+
+/* Tamanho da Fonte */
+.tamanho {
+  font-size: 18px; /* Tamanho padrão da fonte */
+}
+
+/* Cores de Fundo */
+.fundo {
+  background-color: #b9b9b9; /* Fundo cinza claro */
+}
+
+.fundonav {
+  background-color: #adb1b6; /* Fundo cinza mais escuro */
+}
+
+/* Classes de Espaçamento */
+.espaco {
+  padding-top: 115px; /* Padding superior */
+}
+
+.espaco2 {
+  padding-top: 70px; /* Padding superior */
+}
+
+.espacoo {
+  padding-top: 85px; /* Padding superior */
+}
+
+/* Imagem da Navbar */
+.navbar-brand img {
+  max-width: 100%; /* Imagem responsiva */
+  height: auto; /* Mantém a proporção */
+}
+
+/* Imagens do Item do Carrossel */
+.carousel-item img {
+  width: 100%; /* Largura total */
+  height: auto; /* Mantém a proporção */
+}
+
+/* Layout do Cabeçalho */
+.header-bottom-side {
+  display: flex; /* Layout flexível */
+  flex-direction: column; /* Direção em coluna */
+  align-items: center; /* Alinha itens ao centro */
+  text-align: center; /* Texto centralizado */
+}
+
+.header-bottom-side-left {
+  margin-bottom: 20px; /* Margem abaixo da seção esquerda */
+}
+
+.header-bottom-side-right img {
+  max-width: 100%; /* Imagem responsiva */
+  height: auto; /* Mantém a proporção */
+}
+
+/* Estilos do Card */
+.card {
+  margin-bottom: 20px; /* Espaço abaixo dos cards */
+}
+
+.card-image {
+  width: 100%; /* Largura total */
+  height: auto; /* Mantém a proporção */
+}
+
+.card-button {
+  display: block; /* Exibe como bloco */
+  text-align: center; /* Texto centralizado */
+  margin-top: 10px; /* Espaço acima do botão */
+}
+
+/* Layout Responsivo para Telas Médias */
+@media (min-width: 576px) {
+  .header-bottom-side {
+      flex-direction: row; /* Direção em linha */
+      justify-content: space-between; /* Espaço entre itens */
+      align-items: center; /* Alinha itens ao centro */
+  }
+
+  .header-bottom-side-left, .header-bottom-side-right {
+      flex: 1; /* Flex igual para ambos os lados */
+  }
+
+  .header-bottom-side-left {
+      margin-bottom: 0; /* Remove margem */
+  }
+
+  .header-bottom-side-right img {
+      max-width: 100%; /* Imagem responsiva */
+      height: auto; /* Mantém a proporção */
+  }
+}
+
+/* Layout Responsivo para Telas Maiores */
+@media (min-width: 768px) {
+  .espacoo .row {
+      justify-content: center; /* Centraliza as linhas */
+  }
+
+  .card {
+      max-width: 300px; /* Largura máxima para os cards */
+  }
+}
+
+/* Estilos do Rodapé */
+@media (min-width: 992px) {
+  footer .container {
+      display: flex; /* Layout flexível */
+      flex-direction: row; /* Direção em linha */
+      justify-content: space-between; /* Espaço entre itens */
+  }
+
+  footer .row {
+      width: auto; /* Largura automática */
+  }
+
+  footer .row div {
+      margin-bottom: 0; /* Sem margem abaixo dos itens */
+  }
+}
+
+footer {
+  margin-top: 40px; /* Espaço acima do rodapé */
+}
+
+footer .container {
+  display: flex; /* Layout flexível */
+  flex-direction: column; /* Direção em coluna */
+  align-items: center; /* Alinha itens ao centro */
+}
+
+footer .row {
+  width: 100%; /* Largura total */
+}
+
+footer .row div {
+  margin-bottom: 20px; /* Espaço abaixo dos itens do rodapé */
+}
+
+/* Estilos da Imagem do Card */
+.card-img-top {
+  width: 100%; /* Largura total */
+  height: auto; /* Mantém a proporção */
+}
+
+/* Efeito de Zoom na Imagem */
+.img-zoom {
+  transition: transform 0.8s ease-in-out; /* Transição suave para zoom */
+}
+
+.img-zoom:hover {
+  transform: scale(1.1); /* Efeito de zoom ao passar o mouse */
+}
+
+/* Estilos Gerais para Imagens */
+img {
+  border-radius: 8px; /* Cantos arredondados */
+  max-width: 100%; /* Previna overflow */
+  height: auto; /* Mantém a proporção */
+}

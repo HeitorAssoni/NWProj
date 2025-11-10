@@ -1,0 +1,285 @@
+﻿@using System.Data
+@model DataTable
+
+@{
+    ViewData["Title"] = "ViewPaginaPerfil";
+    Layout = "~/Views/Shared/_LayoutPrivado.cshtml";
+}
+
+
+<div class="big-bg" id="home">
+    <div class="bg-content">
+        <h1>Melhor Plataforma para <br>o seu negócio</h1>
+        <hr>
+        <p>
+            A New Old é uma plataforma inovadora que hospeda brechós e lojas, <br> conectando clientes e vendedores de forma prática e intuitiva.
+        </p>
+        <div class="bg-link">
+            <a href="#shop">Conhecer</a>
+        </div>
+    </div>
+</div>
+<!-- end home  -->
+<!-- start second section  -->
+
+
+<!-- end second section  -->
+<!-- start section three  -->
+
+<div class="big-shop" id="shop">
+    <div class="shop-title">
+        <h2>
+            Explore o site <br> da New Old
+        </h2>
+        <p>
+            veja as coisas que você pode fazer no nosso site.
+        </p>
+    </div>
+    <div class="shop-flex">
+        <div class="shop-one">
+            <br>
+            <br>
+            <br>
+            <div class="image-one">
+                <img src="~/images/Black and White Minimalist Elegant Fashion Banner.png" alt="">
+                
+                <div class="overlay">
+                    <div class="txt">
+                        <h3>Explorar Lojas</h3>
+                        <br>
+                        <section>
+                            <div class="link">
+                                <a href="#">Explorar <i class="fas fa-long-arrow-alt-right"></i></a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="shop-one">
+
+            <div class="image-one">
+                <img src="~/images/Grey Black Simple Bold Fashion Product Promotion Landscape Banner.png" alt="">
+                <div class="overlay">
+                    <div class="txt">
+                        <h3>Explorar roupas</h3>
+                        <br>
+                        <section>
+                            <div class="link">
+                                <a href="#">Explorar <i class="fas fa-long-arrow-alt-right"></i></a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <div class="image-one">
+                <img src="~/images/Grey Modern New Collection Photo Collage Fashion Promotion Banner.png" alt="">
+                <div class="overlay">
+                    <div class="txt">
+                        <h3>Divulgar</h3>
+                        <br>
+                        <section>
+                            <div class="link">
+                                <a href="#">Divulgar <i class="fas fa-long-arrow-alt-right"></i></a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="shop-two">
+            <img src="~/images/image (2).png" alt="">
+            <div class="overlay">
+                <div class="txt">
+                    <h3>Cuidados</h3>
+                    <section>
+                        <div class="link">
+                            <a asp-controller="Roupa" asp-action="Pagcuidados">Cuidados <i class="fas fa-long-arrow-alt-right"></i></a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- end section three  -->
+<!-- start section four  -->
+
+
+<div class="big-product" id="features">
+    <div class="product-title">
+        <p>
+            Produtos
+        </p>
+        <h2>
+            Em Destaque
+        </h2>
+        <hr>
+    </div>
+    <div class="product-flex">
+        <div class="product-one">
+            <div class="product-image">
+                <img src="~/images/phpuJHTPT.jfif" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index1"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="left">
+                    <h4>
+                        Moletom - Macho Alfa
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$55.00</section>
+                </div>
+            </div>
+            <article>Unissex</article>
+        </div>
+
+
+        <div class="product-one">
+            <div class="product-image">
+                <img src="~/images/phpHyPPzE.jfif" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index2"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="left">
+                    <h4>
+                        Camisa - Macho Alfa
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$16.00</section>
+                </div>
+            </div>
+            <article>Unissex</article>
+        </div>
+
+
+        <div class="product-one">
+            <div class="product-image">
+                <img src="~/images/1723367729.png" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index3"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="left">
+                    <h4>
+                        Ralph Lauren polo - Chicago
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$53.00</section>
+                </div>
+            </div>
+            <article>Masculino</article>
+        </div>
+
+
+        <div class="product-one">
+            <div class="product-image">
+                <img src="~/images/M1.png" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index4"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="left">
+                    <h4>
+                        Camiseta lisa - Romã
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$55.00</section>
+                </div>
+            </div>
+            <article>Masculino</article>
+        </div>
+    </div>
+</div>
+
+        @if (Model != null)
+        {
+            <div class="big-product" id="roupa">
+                <div class="product-title">
+                    <p>Explorar</p>
+                    <h2>Roupas</h2>
+                    <hr />
+                </div>
+                <div class="product-flex">
+                    @foreach (DataRow row in Model.Rows)
+                    {
+                
+                    <div class="product-one">
+                        <div class="product-image">
+                            <img src="~/@row["Img"]" alt="" />
+                            <div class="overlay">
+                            <a href="@Url.Action("EspecificacaoProd", "Roupa", new { Id_Produto = row["Id_CadastroRoupa"] })"><i class="fas fa-shopping-bag"></i></a>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <div class="left">
+                                <h4>@row["Titulo"]</h4>
+                            </div>
+                            <div class="right">
+                                <section>$@row["Valor"]</section>
+                            </div>
+                        </div>
+                        <article>@row["Categoria"]</article>
+                    </div>
+                
+                    }
+                </div>
+            </div>
+        }
+
+<div class="footer-image" id="contact">
+    <div class="image1">
+        <img src="~/images/Black and Beige Photo New Post Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="~/images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="~/images/Dark Polaroid Photo Collage Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="~/images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="~/images/Grey and White Modern Webinar Announcement Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="~/images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="~/images/Grey and White Modern Webinar Announcement Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="~/images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="~/images/Dark Polaroid Photo Collage Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="~/images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="~/images/Black and Beige Photo New Post Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="~/images/insta.png" alt="">
+        </div>
+    </div>
+</div>
+

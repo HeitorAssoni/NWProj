@@ -1,0 +1,87 @@
+﻿@using System.Data
+@model DataTable
+
+
+@{
+    ViewData["Title"] = "Selecionar Colaborador";
+    Layout = "~/Views/Shared/_LayoutAdminstrativo.cshtml";
+}
+
+<div class="container-fluid text-center">
+
+    <div class="row">
+        <div class="col-md-12">
+
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                <a class="btn btn-primary" role="button" asp-controller="AreaAdministrativa"
+                   asp-action="InserirExibirUsu">Adicionar Usuario</a>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12">
+            <h1 class="display-4">Gerenciar Usuarios</h1>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12 d-flex flex-column">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Nome Completo</th>
+                        <th scope="col">Senha</th>
+                        <th scope="col">Data de nascimento</th>
+                        <th scope="col">Telefone</th>
+                        <th scope="col">Permissão</th>
+                        <th scope="col">Editar-Excluir</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    @if (Model != null)
+                    {
+                        @foreach (DataRow row in Model.Rows)
+                        {
+                            <tr>
+                                <th scope="row">@row["IdUsuario"]</th>
+                                <td>@row["email"]</td>
+                                <td>@row["nome_completo"]</td>
+                                <td>@row["senha"]</td>
+                                <td>@row["data_nascimento"]</td>
+                                <td>@row["telefone"]</td>
+                                <td>@row["permissao"]</td>
+                                <td>
+                                    <div class="bnt-group" role="group" aria-label="Basic example">
+                                        <a role="button" class="btn btn-primary"
+                                           asp-route-IdUsuario=@row["IdUsuario"]
+                                           asp-controller="AreaAdministrativa"
+                                           asp-action="AlterarExibirUsu">Alterar </a>
+                                        <a role="button" class="btn btn-danger"
+                                           asp-route-IdUsuario="@row["IdUsuario"]"
+                                           asp-controller="AreaAdministrativa"
+                                           asp-action="ExcluirProcessarUsu">Excluir</a>
+
+
+
+
+
+                                    </div>
+                                </td>
+
+                            </tr>
+                        }
+
+                    }
+
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+</div>
+

@@ -1,0 +1,52 @@
+﻿@model RoupaViewModel;
+@{
+    ViewData["Title"] = "ViewInserirRoupa";
+    Layout = "~/Views/Shared/_LayoutAdcRoupa.cshtml";
+}
+  <div class="Centralizar-container">
+    <div class="container1">
+        <form asp-controller="Roupa" asp-action="AlterarProcessar" method="post" enctype="multipart/form-data">
+
+            <div>
+                <input type="hidden" asp-for="Id_roupa" />
+            </div>
+
+            <center><img src="~/imgs/Design sem nome (1).png" alt="" class="imgLogo"></center>
+            
+            <h1 class="titulo">Adicione um produto...</h1>
+            <div class="form-group ">
+                <label class="fonte">Adicione um breve titulo.. </label>
+                <input type="text" class="form-control estiloform" id="Titulo" aria-describedby="emailHelp" asp-for="Titulo">
+            </div>
+            <div class="form-group ">
+                <label class="fonte">De uma descrição ao produto..</label>
+                <input type="text" class="form-control estiloform"  aria-describedby="emailHelp" asp-for="Descricao">
+            </div>
+            <div class="form-group ">
+                <label class="fonte"> Digite o valor..</label>
+                <input type="text" asp-format="{0:N2}" class="form-control estiloform" id="valor" aria-describedby="emailHelp" asp-for="Valor">
+            </div>
+            <div class="form-group ">
+                <label class="fonte">Digite o tamanho (ex.. PP, P, M, G, GG..)</label>
+                <input type="text" class="form-control estiloform" id="tamanho" aria-describedby="emailHelp" asp-for="Tamanho">
+            </div>
+            <div class="form-group ">
+                <label class="fonte"> Digite a cor </label>
+                        <input type="text" class="form-control estiloform" id="genero" aria-describedby="emailHelp" asp-for="Cor">
+            </div>
+            <div class="form-group ">
+                <label class="fonte">Digite o genero</label>
+                <input type="text" class="form-control" id="img" asp-for="Genero">
+            </div>
+
+            <div class="form-group ">
+                <label class="fonte">Adicione uma imagem do seu produto</label>
+                <input type="file" class="form-control" id="img" asp-for="File">
+            </div>
+
+
+            <button  class="btn btn-primary btn-enviar" style="margin-left: 20px">Enviar</button>
+            <a class="btn btn-danger" asp-controller="Roupa" asp-action="Selecionar" style="margin-left: 20px">Cancelar</a>
+        </form>
+    </div>  
+  </div>

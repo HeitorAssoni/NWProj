@@ -1,0 +1,80 @@
+﻿@using System.Data
+@model DataTable
+
+
+@{
+    ViewData["Title"] = "Selecionar Colaborador";
+    Layout = "~/Views/Shared/_LayoutAdminstrativo.cshtml";
+}
+
+<div class="container-fluid text-center">
+
+    <div class="row">
+    </div>
+    <div class="row">
+        <div class="col-md-12">
+            <h1 class="display-4">Gerenciar Publicações </h1>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12 d-flex flex-column">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Nome</th>
+                        <th scope="col">Valor</th>
+                        <th scope="col">Descrição</th>
+                        <th scope="col">Cor</th>
+                        <th scope="col">Tamanho</th>
+                        <th scope="col">Caminho Img</th>
+                        <th scope="col">Editar-Excluir</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    @if (Model != null)
+                    {
+                        @foreach (DataRow row in Model.Rows)
+                        {
+                            <tr>
+                                <th scope="row">@row["Id_CadastroRoupa"]</th>
+                                <td>@row["Titulo"]</td>
+                                <td>@row["Valor"]</td>
+                                <td>@row["Descricao"]</td>
+                                <td>@row["Cor"]</td>
+                                <td>@row["Tamanho"]</td>
+                                <td>@row["Img"]</td>
+                                <td>
+                                    <div class="bnt-group" role="group" aria-label="Basic example">
+                                        <a role="button" class="btn btn-primary"
+                                           asp-route-IdPublicacao=@row["Id_CadastroRoupa"]
+                                           asp-controller="AreaAdministrativa"
+                                           asp-action="AlterarExibirPubli">Alterar </a>
+                                        <a role="button" class="btn btn-danger"
+                                           asp-route-IdPublicacao="@row["Id_CadastroRoupa"]"
+                                           asp-controller="AreaAdministrativa"
+                                           asp-action="ExcluirProcessarPubli">Excluir</a>
+
+
+
+
+
+                                    </div>
+                                </td>
+
+                            </tr>
+                        }
+
+                    }
+
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+</div>
+

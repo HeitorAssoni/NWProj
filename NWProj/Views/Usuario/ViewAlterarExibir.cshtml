@@ -1,0 +1,69 @@
+﻿
+@{
+    ViewData["Title"] = "ViewAlterarExibir";
+}
+
+<h1>ViewAlterarExibir</h1>
+
+@model UsuarioViewModel
+
+@{
+    ViewData["Title"] = "Fazer cadastro new old";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Fazer Cadastro NEW OLD</h1>
+</div>
+
+
+<form asp-controller="Usuario" asp-action="InserirProcessar" method="post">
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+
+            <label for="email" class="form-label">Email</label>
+            <input type="text" class="form-control" id="email"
+                   placeholder="Digite o seu email." asp-for="Email">
+        </div>
+
+        <div class="col-md-6">
+
+            <label for="nome_completo" class="form-label">Nome Completo</label>
+            <input type="text" class="form-control" id="nome_completo"
+                   placeholder="Digite o seu nome completo" asp-for="Nome_Completo">
+        </div>
+
+    </div>
+    <br />
+
+    <div class="row gx-5">
+        <div class="col-md-6">
+
+            <label for="senha" class="form-label">Senha</label>
+            <input type="text" class="form-control" id="senha"
+                   placeholder="Digite a sua senha." asp-for="Senha">
+        </div>
+
+        <div class="col-md-6">
+
+            <label for="dataNasc" class="form-label">Data De Nascimento</label>
+            <input type="date" class="form-control" id="dataNasc"
+                   placeholder="Digite sua data de nascimento" asp-for="DataNasc">
+        </div>
+
+        <div class="col-md-6">
+
+            <label for="telefone" class="form-label">Telefone</label>
+            <input type="text" class="form-control" id="telefone"
+                   placeholder="Digite seu telefone." asp-for="Telefone">
+        </div>
+    </div>
+
+    <br />
+    <div class="d-grid gap-2">
+        <button type="submit" class="btn btn-primary">Inserir</button>
+
+        <a class="btn btn-secondary" role="button" asp-controller="Usuarios" asp-action="Inserir">Voltar</a>
+    </div>
+</form>
+

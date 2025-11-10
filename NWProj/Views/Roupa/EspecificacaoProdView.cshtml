@@ -1,0 +1,143 @@
+﻿@using System.Data
+@model DataTable
+
+
+
+@{
+    ViewData["Title"] = "ImagemView";
+    Layout = "~/Views/Shared/_LayoutRoupas.cshtml";
+}
+
+
+@*
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="nav-logo">CuriousAman</a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+    <script src="script.js"></script>
+</body>
+*@
+
+@*
+// Navbar
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Navbar.css">
+    <title>Navbar</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">MeuSite</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="corLetra">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+    <script src="Navbar.js"></script>
+</body>
+*@
+
+@* /////////////////////////////////////////////////////////////////////////////////////// *@
+
+@if (Model != null)
+{
+    @foreach (DataRow row in Model.Rows)
+    {
+
+        <div class="row">
+            <div class="offset-lg-1 col-11 espacamento">
+                @*
+        <p>
+        <i class="fa-solid fa-star" style="color: #ffd22e;"></i><i class="fa-solid fa-star" style="color: #ffd22e;"></i><i class="fa-solid fa-star" style="color: #ffd22e;"></i><i class="fa-solid fa-star" style="color: #ffd22e;"></i><i class="fa-solid fa-star" style="color: #ffd22e;"></i>
+        <br><br>
+        Elegância e Conforto especialmente para você
+        </p>
+        *@
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="offset-lg-1 col-lg-6 col-12 colunaImg borda">
+                @* <img src="~/images/d.png" /> *@
+                <img src="~/@row["Img"]" alt="" class="img" width="70%" height="70%"/>
+            </div>
+            <div class="col-lg-4 offset-lg-1 col-12 tamanhoCardM">
+                <div class="card borda">
+                    <div class="card-body">
+                        <h5 class="card-title" style="margin-left: 50px;">@row["Titulo"]</h5>
+                        <h3 class="card-text text-center">@row["Valor"]</h3>
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><i class="fa-solid fa-shirt"></i> Tamanho: @row["Tamanho"]</li>
+                        <li class="list-group-item"><i class="fa-solid fa-sun"></i> @row["Descricao"]</li>
+                        <li class="list-group-item" style="margin-left:10px;"> @row["Categoria"]</li>
+                    </ul>
+                    <br>
+                    <div>
+                        <p class="card-text text-center">Aproveite</p>
+                        <h5 class="text-center">Entre em contato</h5>
+                    </div>
+                    <br>
+                    @{
+                        string tituloProduto = row["Titulo"].ToString();
+                        string tituloFormatado = tituloProduto.Replace(" ", "%20").Replace("&", "%26").Replace("#", "%23");
+                    }
+                    <div class="text-center">
+                        <button type="button" class="borda corbotao"
+                                onclick="window.location.href='https://wa.me/5516993432950?text=Olá, estou interessado no produto @tituloFormatado'">
+                            Contato Vendedor
+                        </button>
+                    </div>
+                    <div style="padding-top: 10px;"></div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+    }
+
+
+}
+

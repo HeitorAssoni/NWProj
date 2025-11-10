@@ -1,0 +1,301 @@
+﻿@{
+    ViewData["Title"] = "ViewPaginaPerfil";
+    Layout = "~/Views/Shared/_LayoutPublico.cshtml";
+}
+
+
+<div class="big-bg" id="home">
+    <div class="bg-content">
+        <h1>Melhor Plataforma para <br>o seu negócio</h1>
+        <hr>
+        <p>
+            A New Old é uma plataforma inovadora que hospeda brechós e lojas, <br> conectando clientes e vendedores de forma prática e intuitiva.
+        </p>
+        <div class="bg-link">
+            <a href="#shop">Conhecer</a>
+        </div>
+    </div>
+</div>
+<!-- end home  -->
+<!-- start second section  -->
+
+<!-- end second section  -->
+<!-- start section three  -->
+
+<div class="big-shop" id="shop">
+    <div class="shop-title">
+        <h2>
+            Explore o site <br> da New Old
+        </h2>
+        <p>
+            veja as coisas que você pode fazer no nosso site.
+        </p>
+    </div>
+    <div class="shop-flex">
+        <div class="shop-one">
+            <br>
+            <br>
+            <br>
+            <div class="image-one">
+                <img src="images/Black and White Minimalist Elegant Fashion Banner.png" alt="">
+                <div class="overlay">
+                    <div class="txt">
+                        <h3>Explorar Lojas</h3>
+                        <br>
+                        <section>
+                            <div class="link">
+                                <a href="#">Explorar <i class="fas fa-long-arrow-alt-right"></i></a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="shop-one">
+
+            <div class="image-one">
+                <img src="images/Grey Black Simple Bold Fashion Product Promotion Landscape Banner.png" alt="">
+                <div class="overlay">
+                    <div class="txt">
+                        <h3>Explorar roupas</h3>
+                        <br>
+                        <section>
+                            <div class="link">
+                                <a href="#">Explorar <i class="fas fa-long-arrow-alt-right"></i></a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+            <div class="image-one">
+                <img src="images/Grey Modern New Collection Photo Collage Fashion Promotion Banner.png" alt="">
+                <div class="overlay">
+                    <div class="txt">
+                        <h3>Divulgar</h3>
+                        <br>
+                        <section>
+                            <div class="link">
+                                <a href="#">Divulgar <i class="fas fa-long-arrow-alt-right"></i></a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="shop-two">
+            <img src="images/image (2).png" alt="">
+            <div class="overlay">
+                <div class="txt">
+                    <h3>Cuidados</h3>
+                    <br />
+                    <section>
+                        <div class="link">
+                            <a href="cuidados.html">Cuidados <i class="fas fa-long-arrow-alt-right"></i></a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- end section three  -->
+
+<div class="big-product" id="Usar">
+    <div class="product-title">
+        <p>
+            Publique sua
+        </p>
+        <h2>
+            Primeira Roupa
+        </h2>
+        <hr>
+    </div>
+
+    <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+            <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="~/images/Captura de tela 2024-11-24 200528.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Passo 1</h5>
+                    <p>faça login com a conta cadastrada por você</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="~/images/Captura de tela 2024-11-24 200634.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Passo 2</h5>
+                    <p>Clique no ícone de perfil</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="~/images/Captura de tela 2024-11-24 214859.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 style="color: red;">Passo 3</h5>
+                    <p style="color: red;">E clique em publicar, assim você poderá anunciar seu produto</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-target="#carouselExampleCaptions" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-target="#carouselExampleCaptions" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </button>
+    </div>
+</div>
+
+
+
+<!-- start section four  -->
+
+<div class="big-product" id="features">
+    <div class="product-title">
+        <p>
+            Produtos
+        </p>
+        <h2>
+            Em Destaque
+        </h2>
+        <hr>
+    </div>
+    <div class="product-flex" >
+        <div class="product-one">
+            <div class="product-image">
+                <img src="images/phpuJHTPT.jfif" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index1"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="left">
+                    <h4>
+                        Moletom - Macho Alfa
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$55.00</section>
+                </div>
+            </div>
+            <article>Unissex</article>
+        </div>
+
+
+        <div class="product-one">
+            <div class="product-image">
+                <img src="images/phpHyPPzE.jfif" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index2"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="left">
+                    <h4>
+                        Camisa - Macho Alfa
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$16.00</section>
+                </div>
+            </div>
+            <article>Unissex</article>
+        </div>
+
+
+        <div class="product-one">
+            <div class="product-image">
+                <img src="images/1723367729.png" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index3"><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="left">
+                    <h4>
+                        Ralph Lauren polo - Chicago
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$53.00</section>
+                </div>
+            </div>
+            <article>Masculino</article>
+        </div>
+
+
+        <div class="product-one" >
+            <div class="product-image">
+                <img src="images/M1.png" alt="">
+                <div class="overlay">
+                    <a asp-controller="Roupa" asp-action="index4" ><i class="fas fa-shopping-bag"></i></a>
+                </div>
+            </div>
+            <div class="content" >
+                <div class="left">
+                    <h4>
+                        Camiseta lisa - Romã
+                    </h4>
+                </div>
+                <div class="right">
+                    <section>$55.00</section>
+                </div>
+            </div>
+            <article>Masculino</article>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="footer-image" id="contact">
+    <div class="image1">
+        <img src="~/images/Black and Beige Photo New Post Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="images/Dark Polaroid Photo Collage Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="images/Grey and White Modern Webinar Announcement Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="images/Grey and White Modern Webinar Announcement Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="images/Dark Polaroid Photo Collage Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="images/insta.png" alt="">
+        </div>
+    </div>
+    <div class="image1">
+        <img src="images/Black and Beige Photo New Post Instagram Post.png" alt="">
+        <div class="insta">
+            <img src="images/insta.png" alt="">
+        </div>
+    </div>
+</div>
+
